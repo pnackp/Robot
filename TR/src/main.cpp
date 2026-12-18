@@ -1,18 +1,17 @@
 #include <Arduino.h>
+#include <BLEGamepadClient.h>
+#include <controller/motor.h>
 
-// put function declarations here:
-int myFunction(int, int);
+XboxController controller;
 
-void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+void setup(void) {
+  Serial.begin(115200);
+  controller.begin();
+  motor_init();
+  return;
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+  delay(20); 
+  return;
 }
