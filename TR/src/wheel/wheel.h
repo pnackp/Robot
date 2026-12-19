@@ -1,5 +1,5 @@
-#ifndef MOTOR_H
-#define MOTOR_H
+#ifndef WHEEL_H
+#define WHEEL_H
 
 #define W_TL_R 1 
 #define W_TL_L 2
