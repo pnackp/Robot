@@ -58,7 +58,7 @@ public:
 
     void onScanEnd(const NimBLEScanResults& scanResults, int reason) override {
         Serial.printf("Scan ended (found=%d, reason=%d)\n", scanResults.getCount(), reason);
-        return;
+        return ;
     }
 };
 
