@@ -58,7 +58,7 @@ public:
 
     void onScanEnd(const NimBLEScanResults& scanResults, int reason) override {
         Serial.printf("Scan ended (found=%d, reason=%d)\n", scanResults.getCount(), reason);
-        return ;
+        return;
     }
 };
 
@@ -163,6 +163,7 @@ Controller controller;
 
 void setup() {
     Serial.begin(115200);
+    Serial1.begin(115200 , SERIAL_8N1 ,  16 , 17);
     if (!controller.begin()) ESP.restart();
 }
 
