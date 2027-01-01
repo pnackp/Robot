@@ -9,7 +9,9 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/pnack/Project/Robocon2027/TR/src",
+                "C:/Users/pnack/Project/Robocon2027/TR/.pio/libdeps/esp32/BLE-Gamepad-Client/src",
                 "C:/Users/pnack/Project/Robocon2027/TR/.pio/libdeps/esp32/NimBLE-Arduino/src",
+                "C:/Users/pnack/Project/Robocon2027/TR",
                 "C:/Users/pnack/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                 "C:/Users/pnack/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/qio_qspi/include",
                 "C:/Users/pnack/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/include/esp_libc/platform_include",
@@ -509,7 +511,9 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/pnack/Project/Robocon2027/TR/src",
+                    "C:/Users/pnack/Project/Robocon2027/TR/.pio/libdeps/esp32/BLE-Gamepad-Client/src",
                     "C:/Users/pnack/Project/Robocon2027/TR/.pio/libdeps/esp32/NimBLE-Arduino/src",
+                    "C:/Users/pnack/Project/Robocon2027/TR",
                     "C:/Users/pnack/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                     "C:/Users/pnack/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/qio_qspi/include",
                     "C:/Users/pnack/.platformio/packages/framework-arduinoespressif32-esp32s3-libs/include/esp_libc/platform_include",
